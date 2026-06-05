@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9400ccb3fd006a047acff25c166cb93d, type: 3}
+  m_Name: EspadaDesbloqueio
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCard
+  cardName: 'Espada '
+  icon: {fileID: 1114969948737378732, guid: d06f074ea4da09b488f2198238547db8, type: 3}
+  description: "Corta em meia lua na dire\xE7\xE3o do player"
+  isWeaponUnlock: 1
+  weaponPrefab: {fileID: 4618385620650917607, guid: aaaee72b18891f344b95a2262a7c8644, type: 3}
+  weaponData: {fileID: 11400000, guid: 8fffd60c7ea7323439019fc2b7667688, type: 2}
+  isWeaponUpgrade: 0
+  targetWeapon: {fileID: 0}
+  statusQuePodeMelhorar: 

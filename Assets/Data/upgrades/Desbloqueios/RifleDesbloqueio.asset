@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9400ccb3fd006a047acff25c166cb93d, type: 3}
+  m_Name: RifleDesbloqueio
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCard
+  cardName: 'Rifle '
+  icon: {fileID: 3975533353174232924, guid: caed0838231bddd46a1d636be7357f41, type: 3}
+  description: 'Atira  projetil diretamente no inimigo podendo atravessar '
+  isWeaponUnlock: 1
+  weaponPrefab: {fileID: 4612275486321266792, guid: 14eb8af621959364ab72c7f19fdaa48d, type: 3}
+  weaponData: {fileID: 11400000, guid: 7ebf446b3cd9c5e45a3d82e404a773f7, type: 2}
+  isWeaponUpgrade: 0
+  targetWeapon: {fileID: 0}
+  statusQuePodeMelhorar: 

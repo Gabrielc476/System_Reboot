@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9400ccb3fd006a047acff25c166cb93d, type: 3}
+  m_Name: MangualDesbloqueio
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCard
+  cardName: Mangual
+  icon: {fileID: -2995404689706398040, guid: 1d0aef7c8e8e0dd4da2c00ae655e967f, type: 3}
+  description: "Ataque em \xE1rea giratorio ao redor do player"
+  isWeaponUnlock: 1
+  weaponPrefab: {fileID: 219217171200830049, guid: 0fcdb1661db8e264f9bbc1ebe7d3083a, type: 3}
+  weaponData: {fileID: 11400000, guid: d6701cfa0e80eb6449f1d9cd1b737ab2, type: 2}
+  isWeaponUpgrade: 0
+  targetWeapon: {fileID: 0}
+  statusQuePodeMelhorar: 

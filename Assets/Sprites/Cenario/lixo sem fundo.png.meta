@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 6147b820d37796145b5a9d0cce3f343f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -98304098910167552
+    second: lixo sem fundo_0
+  - first:
+      213: -4240452626378100694
+    second: lixo sem fundo_1
+  - first:
+      213: 457966746890736784
+    second: lixo sem fundo_2
+  - first:
+      213: -2069455833664691942
+    second: lixo sem fundo_3
+  - first:
+      213: 7916010887438237475
+    second: lixo sem fundo_4
+  - first:
+      213: -5714866121442531290
+    second: lixo sem fundo_5
+  - first:
+      213: 625250833703874890
+    second: lixo sem fundo_6
+  - first:
+      213: 2884317722975696811
+    second: lixo sem fundo_7
+  - first:
+      213: -522110546384621702
+    second: lixo sem fundo_8
+  - first:
+      213: -3003278777183047421
+    second: lixo sem fundo_9
+  - first:
+      213: 7438861265963514175
+    second: lixo sem fundo_10
+  - first:
+      213: -5439574924648566105
+    second: lixo sem fundo_11
+  - first:
+      213: 4848270846003178476
+    second: lixo sem fundo_12
+  - first:
+      213: -5886825958157826167
+    second: lixo sem fundo_13
+  - first:
+      213: -3203117577396106848
+    second: lixo sem fundo_14
+  - first:
+      213: 8607410820010300419
+    second: lixo sem fundo_15
+  - first:
+      213: -7195300825274940395
+    second: lixo sem fundo_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lixo sem fundo_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 232
+        width: 186
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e9e7061f0c2aef0800000000000000
+      internalID: -98304098910167552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 262
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a207cdd9dc2e625c0800000000000000
+      internalID: -4240452626378100694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 256
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0941d5374560b5600800000000000000
+      internalID: 457966746890736784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_3
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 266
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a116e0c32e0d743e0800000000000000
+      internalID: -2069455833664691942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_4
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 262
+        width: 146
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f71e716f15bdd60800000000000000
+      internalID: 7916010887438237475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_5
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 256
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628e08c8a87b0b0b0800000000000000
+      internalID: -5714866121442531290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_6
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 256
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41bf6e02565da800800000000000000
+      internalID: 625250833703874890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_7
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 252
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba77451ffa7270820800000000000000
+      internalID: 2884317722975696811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_8
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 226
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f624d693711c8f0800000000000000
+      internalID: -522110546384621702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_9
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 231
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301f88c3dd53256d0800000000000000
+      internalID: -3003278777183047421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_10
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 102
+        width: 251
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39fa2b98e42c3760800000000000000
+      internalID: 7438861265963514175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_11
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 97
+        width: 222
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a233371d6fb284b0800000000000000
+      internalID: -5439574924648566105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_12
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 7
+        width: 114
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebe6eea5a4884340800000000000000
+      internalID: 4848270846003178476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_13
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 16
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98744751bfacd4ea0800000000000000
+      internalID: -5886825958157826167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_14
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 8
+        width: 133
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9ce71c88d3c83d0800000000000000
+      internalID: -3203117577396106848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_15
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 14
+        width: 72
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304519a698aa37770800000000000000
+      internalID: 8607410820010300419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lixo sem fundo_16
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 13
+        width: 142
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51489619508252c90800000000000000
+      internalID: -7195300825274940395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lixo sem fundo_0: -98304098910167552
+      lixo sem fundo_1: -4240452626378100694
+      lixo sem fundo_10: 7438861265963514175
+      lixo sem fundo_11: -5439574924648566105
+      lixo sem fundo_12: 4848270846003178476
+      lixo sem fundo_13: -5886825958157826167
+      lixo sem fundo_14: -3203117577396106848
+      lixo sem fundo_15: 8607410820010300419
+      lixo sem fundo_16: -7195300825274940395
+      lixo sem fundo_2: 457966746890736784
+      lixo sem fundo_3: -2069455833664691942
+      lixo sem fundo_4: 7916010887438237475
+      lixo sem fundo_5: -5714866121442531290
+      lixo sem fundo_6: 625250833703874890
+      lixo sem fundo_7: 2884317722975696811
+      lixo sem fundo_8: -522110546384621702
+      lixo sem fundo_9: -3003278777183047421
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

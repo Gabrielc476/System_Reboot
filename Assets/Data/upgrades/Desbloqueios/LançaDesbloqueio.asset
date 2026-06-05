@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9400ccb3fd006a047acff25c166cb93d, type: 3}
+  m_Name: "Lan\xE7aDesbloqueio"
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCard
+  cardName: "Lan\xE7a"
+  icon: {fileID: 7093055472694184344, guid: 2cbbf116390de8445aaebd490bea27db, type: 3}
+  description: ataca diretamente no inimigo podendo atravessar
+  isWeaponUnlock: 1
+  weaponPrefab: {fileID: 1814063462141068407, guid: 9539c41a542e5894e864de508be79f25, type: 3}
+  weaponData: {fileID: 11400000, guid: 9a1fe886ab860344dae8673de0d6105a, type: 2}
+  isWeaponUpgrade: 0
+  targetWeapon: {fileID: 0}
+  statusQuePodeMelhorar: 
